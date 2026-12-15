@@ -1,3 +1,21 @@
-# 节点与留痕字段规则示例包
+# order-node-evidence-field-samples
 
-订单节点与确权留痕字段的写法示例，给外贸 ERP 工程师参考：节点状态、确认人、时间戳、原文附件、拒签标记怎么落字段；只给示例，不替你嵌系统。
+> Order Node and Evidence Field Samples — an Agent skill package compliant with the `SKILL.md` specification.
+
+Writing examples for order-node status and evidence/confirmation fields, for foreign trade ERP engineers: how to record node status, confirmer, timestamp, original attachment, and refusal-to-sign flags. Examples only - it does not embed itself into your system.
+
+## What this skill does
+
+Writing examples for order-node status and evidence/confirmation fields, for foreign trade ERP engineers: how to record node status, confirmer, timestamp, original attachment, and refusal-to-sign flags. Examples only - it does not embed itself into your system.
+
+## Usage
+
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
+
+## About
+
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
+
+---
+
+See [SKILL.md](SKILL.md) for the full capability description.

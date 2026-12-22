@@ -1,12 +1,12 @@
-# order-node-evidence-field-samples
+# order-trace-field-quickwrite
 
-> Order Node and Evidence Field Samples — an Agent skill package compliant with the `SKILL.md` specification.
+> Order Trace Field Quickwrite — an Agent skill package compliant with the `SKILL.md` specification.
 
-Writing examples for order-node status and evidence/confirmation fields, for foreign trade ERP engineers: how to record node status, confirmer, timestamp, original attachment, and refusal-to-sign flags. Examples only - it does not embed itself into your system.
+Write down traceable fields for foreign-trade order milestones: status, confirmer, timestamp, source attachment and sent-but-unsigned marks; paste emails or chat exports to get a milestone checklist and confirmation points.
 
 ## What this skill does
 
-Writing examples for order-node status and evidence/confirmation fields, for foreign trade ERP engineers: how to record node status, confirmer, timestamp, original attachment, and refusal-to-sign flags. Examples only - it does not embed itself into your system.
+Write down traceable fields for foreign-trade order milestones: status, confirmer, timestamp, source attachment and sent-but-unsigned marks; paste emails or chat exports to get a milestone checklist and confirmation points.
 
 ## Usage
 

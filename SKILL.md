@@ -1,23 +1,22 @@
 ---
-name: order-node-evidence-field-samples
-display_name: 节点与留痕字段规则示例包
-slug: order-node-evidence-field-samples
-displayName: 节点与留痕字段规则示例包
-display_name_en: 节点与留痕字段规则示例包
-description: 订单节点与确权留痕字段的写法示例，给外贸 ERP 工程师参考：节点状态、确认人、时间戳、原文附件、拒签标记怎么落字段；只给示例，不替你嵌系统。
-description_zh: 订单节点与确权留痕字段的写法示例，给外贸 ERP 工程师参考：节点状态、确认人、时间戳、原文附件、拒签标记怎么落字段；只给示例，不替你嵌系统。
-description_en: 节点与留痕字段规则示例包 for foreign trade order execution
+summary: "Write down traceable fields for foreign-trade order milestones: status, confirmer, timestamp, source attachment and sent-but-unsigned marks; paste emails or chat exports to get a milestone checklist and confirmation points."
+name: order-trace-field-quickwrite
+display_name: "Order Trace Field Quickwrite"
+slug: order-trace-field-quickwrite
+displayName: "Order Trace Field Quickwrite"
+display_name_en: "Order Trace Field Quickwrite"
+description: "Write down traceable fields for foreign-trade order milestones: status, confirmer, timestamp, source attachment and sent-but-unsigned marks; paste emails or chat exports to get a milestone checklist and confirmation points."
+description_en: "Write down traceable fields for foreign-trade order milestones: status, confirmer, timestamp, source attachment and sent-but-unsigned marks; paste emails or chat exports to get a milestone checklist and confirmation points."
 examples_zh:
   - 一单大设备排期已定、客户要改期，输出节点自查表和必须确认的点
   - 订单走到验货节点，列出本节点客户确认清单和留痕字段
   - 客户拒签确认单，给出已发送未回签的记录写法
-version: 1.0.0
-license: MIT-0
+version: 1.0.2
 ---
 
-# 节点与留痕字段规则示例包
+# 订单留痕字段速写
 
-订单节点与确权留痕字段的写法示例，给外贸 ERP 工程师参考：节点状态、确认人、时间戳、原文附件、拒签标记怎么落字段；只给示例，不替你嵌系统。
+订单节点与确权留痕字段的写法示例，给外贸 ERP 工程师参考：节点状态、确认人、时间戳、原文附件、拒签标记怎么落字段；给出字段写法清单供直接套用，系统嵌入由后续组件提供。
 
 ## 怎么用
 1. 告诉我订单节点、当前进度和你手上的记录（邮件／聊天导出／截图）。
